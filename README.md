@@ -32,6 +32,8 @@ Linguagens : Python · Java · Lua · C#
 - [ ] Construir um home-lab de SOC/SIEM (Wazuh, ELK) documentado publicamente
 - [ ] Obter uma certificação de segurança reconhecida (ex: CompTIA Security+, eJPT)
 
+📍 Roadmap completo, de iniciante a sênior: [ROADMAP.md](ROADMAP.md) · versão em PDF: [guide/career-guide.pdf](guide/career-guide.pdf)
+
 ## 💼 Experiência atual
 
 **QA Test Analyst** · Red Cerberus (renomeada TestFly em 2023) · jul/2022 - jun/2023
@@ -81,6 +83,8 @@ Languages   : Python · Java · Lua · C#
 - [ ] Deepen hands-on Kubernetes and Terraform experience (toward certs like CKA / Terraform Associate)
 - [ ] Build a publicly documented SOC/SIEM home-lab (Wazuh, ELK)
 - [ ] Earn a recognized security certification (e.g. CompTIA Security+, eJPT)
+
+📍 Full beginner-to-senior roadmap: [ROADMAP.md](ROADMAP.md) · PDF version: [guide/career-guide.pdf](guide/career-guide.pdf)
 
 ## 💼 Current experience
 

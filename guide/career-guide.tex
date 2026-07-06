@@ -1,0 +1,226 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{xcolor}
+
+\definecolor{accent}{HTML}{2563EB}
+\definecolor{darkgray}{HTML}{333333}
+
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent]{hyperref}
+\usepackage{titlesec}
+\usepackage{parskip}
+
+\color{darkgray}
+
+\titleformat{\section}{\Large\bfseries\color{accent}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\color{accent!80!black}}{}{0pt}{}
+\titlespacing{\section}{0pt}{18pt}{8pt}
+\titlespacing{\subsection}{0pt}{12pt}{4pt}
+
+\newlist{tasklist}{itemize}{2}
+\setlist[tasklist]{label=$\square$,leftmargin=1.5em,itemsep=2pt,topsep=2pt}
+\newcommand{\donetask}[1]{\item[\checkmark] #1}
+\newcommand{\opentask}[1]{\item #1}
+
+\newcommand{\ptrole}[1]{\textbf{Cargos-alvo:} #1\par\vspace{4pt}}
+\newcommand{\enrole}[1]{\textbf{Role targets:} #1\par\vspace{4pt}}
+
+\hypersetup{
+    pdftitle={Felipe Silva Alexandre - Career Path Guide},
+    pdfauthor={Felipe Silva Alexandre},
+    pdfsubject={Career roadmap: QA to AppSec/SecDevOps},
+}
+
+\begin{document}
+
+% ============================================================
+%   TITLE
+% ============================================================
+\begin{center}
+    {\Huge\bfseries\color{accent} Felipe Silva Alexandre}\\[6pt]
+    {\Large Career Path Guide --- De QA para AppSec/SecDevOps}\\[4pt]
+    {\large From QA to AppSec/SecDevOps}\\[10pt]
+    \href{https://www.linkedin.com/in/felipealexandre--}{LinkedIn}\quad$\vert$\quad
+    \href{https://github.com/Felpomano}{GitHub}\quad$\vert$\quad
+    \href{mailto:felipeolkei13@gmail.com}{felipeolkei13@gmail.com}
+\end{center}
+
+\vspace{10pt}
+\noindent\textcolor{accent}{\rule{\linewidth}{0.8pt}}
+\vspace{6pt}
+
+% ============================================================
+%   PT-BR
+% ============================================================
+\section*{\Large Português}
+
+\section{Sobre}
+Analista de QA em transição para AppSec / SecDevOps, baseado em São Paulo, Brasil. Testa software profissionalmente há 3+ anos (regressão, smoke e soak testing, incluindo um título AAA de games vencedor de categoria no The Game Awards 2022), estuda Segurança da Informação na Fatec São Caetano do Sul (conclusão prevista jul/2027) e aprende Cloud \& DevSecOps por conta própria (Docker, Kubernetes, Terraform, AWS, CI/CD, Observabilidade). Em busca ativa de uma primeira oportunidade paga em AppSec, SOC ou DevSecOps.
+
+\section{Tecnologias}
+\begin{description}
+    \item[Security] OWASP, LGPD, OSINT, SIEM, Burp Suite, Vulnerability Analysis, Pentesting
+    \item[QA] Jira, TestRail, Regression/Smoke/Soak Testing
+    \item[Cloud/DevOps] Docker, Kubernetes, Terraform, AWS, CI/CD, Observability
+    \item[Linguagens] Python, Java, Lua, C\#
+\end{description}
+
+\section{Roadmap de Carreira}
+
+\subsection{Etapa 0 --- Fundamentos (onde estou agora)}
+\begin{tasklist}
+    \donetask{Certificação LGPD - Fundação Bradesco (Escola Virtual)}
+    \donetask{TOEIC 830 (Listening 405 / Reading 425)}
+    \opentask{Concluir Tecnólogo em Segurança da Informação (Fatec) - previsto jul/2027}
+    \opentask{Montar home-lab de SOC (Wazuh + ELK) para prática de análise de logs}
+    \opentask{Completar o path ``SOC Level 1'' do TryHackMe}
+    \opentask{Praticar CTFs introdutórios (picoCTF)}
+\end{tasklist}
+
+\subsection{Etapa 1 --- Júnior (meta: primeira posição paga, \textasciitilde{}0-1,5 ano)}
+\ptrole{SOC Analyst L1, Junior AppSec/Security Analyst}
+\begin{tasklist}
+    \opentask{Certificação CompTIA Security+}
+    \opentask{Certificação eJPTv2 (pentest introdutório)}
+    \opentask{Praticar triagem de alertas em SIEM}
+    \opentask{Aprender fundamentos de resposta a incidentes}
+    \opentask{Usar Burp Suite (Community) em labs práticos}
+    \opentask{Resolver boxes fáceis no HackTheBox/TryHackMe semanalmente}
+    \opentask{Publicar os primeiros write-ups de CTF no GitHub}
+    \opentask{Conquistar a primeira posição paga em AppSec/SOC/DevSecOps}
+\end{tasklist}
+
+\subsection{Etapa 2 --- Pleno (\textasciitilde{}1,5-3 anos)}
+\ptrole{AppSec Engineer, DevSecOps Engineer}
+\begin{tasklist}
+    \opentask{Certificação AWS Cloud Practitioner}
+    \opentask{Certificação AWS Certified Security - Specialty}
+    \opentask{Certificação HashiCorp Certified: Terraform Associate}
+    \opentask{Certificação CKA (Certified Kubernetes Administrator)}
+    \opentask{Praticar threat modeling}
+    \opentask{Integrar SAST/DAST/SCA em pipelines de CI/CD}
+    \opentask{Aprender segurança de Infrastructure as Code e gestão de segredos}
+    \opentask{Contribuir com um projeto open-source de segurança}
+    \opentask{Iniciar submissões em bug bounty}
+\end{tasklist}
+
+\subsection{Etapa 3 --- Sênior (\textasciitilde{}3-5+ anos)}
+\ptrole{Senior AppSec Engineer, Security Architect}
+\begin{tasklist}
+    \opentask{Certificação OSCP/OSCP+}
+    \opentask{Certificação CKS (Certified Kubernetes Security Specialist)}
+    \opentask{Certificação GIAC (GWEB ou GCLD)}
+    \opentask{Liderar arquitetura de Secure SDLC}
+    \opentask{Implementar ferramental de segurança em escala}
+    \opentask{Mentorar outros profissionais}
+    \opentask{Publicar uma palestra técnica ou artigo em blog}
+\end{tasklist}
+
+\subsection{Hábito diário}
+\begin{tasklist}
+    \opentask{30-60 min de estudo focado por dia}
+    \opentask{Registrar uma coisa aprendida no repositório}
+    \opentask{Pelo menos 1 sala do TryHackMe, alteração no home-lab, ou flag de CTF por semana}
+\end{tasklist}
+
+\section{Experiência \& Formação}
+\textbf{QA Test Analyst} $\cdot$ Red Cerberus (renomeada TestFly em 2023) $\cdot$ jul/2022 - jun/2023\\
+Testes de regressão, smoke e soak em um título AAA de games; documentação e rastreamento de \textasciitilde{}20 bugs/mês via Jira; padronização do ciclo de testes da equipe em TestRail, com foco em identificar riscos técnicos e de segurança além de bugs funcionais.
+
+\textbf{Formação:} Tecnólogo em Segurança da Informação (em andamento, Fatec São Caetano do Sul) $\cdot$ Tecnólogo em Jogos Digitais (concluído) $\cdot$ Técnico em Eletrônica
+
+\vspace{16pt}
+\noindent\textcolor{accent}{\rule{\linewidth}{0.8pt}}
+\vspace{6pt}
+
+% ============================================================
+%   ENGLISH
+% ============================================================
+\section*{\Large English}
+
+\section{About}
+QA Analyst transitioning into AppSec / SecDevOps, based in São Paulo, Brazil. 3+ years of professional software testing (regression, smoke, and soak testing, including on an AAA game title that won a category at The Game Awards 2022), studying Information Security at Fatec São Caetano do Sul (expected graduation Jul 2027), and self-teaching Cloud \& DevSecOps (Docker, Kubernetes, Terraform, AWS, CI/CD, Observability). Actively job-searching for a first paid role in AppSec, SOC, or DevSecOps.
+
+\section{Technologies}
+\begin{description}
+    \item[Security] OWASP, LGPD, OSINT, SIEM, Burp Suite, Vulnerability Analysis, Pentesting
+    \item[QA] Jira, TestRail, Regression/Smoke/Soak Testing
+    \item[Cloud/DevOps] Docker, Kubernetes, Terraform, AWS, CI/CD, Observability
+    \item[Languages] Python, Java, Lua, C\#
+\end{description}
+
+\section{Career Roadmap}
+
+\subsection{Stage 0 --- Foundation (where I am now)}
+\begin{tasklist}
+    \donetask{LGPD certification - Fundação Bradesco (Escola Virtual)}
+    \donetask{TOEIC 830 (Listening 405 / Reading 425)}
+    \opentask{Complete the Information Security degree (Fatec) - expected Jul 2027}
+    \opentask{Build a SOC home-lab (Wazuh + ELK) for log-analysis practice}
+    \opentask{Complete TryHackMe's ``SOC Level 1'' path}
+    \opentask{Practice introductory CTFs (picoCTF)}
+\end{tasklist}
+
+\subsection{Stage 1 --- Junior (target: first paid role, \textasciitilde{}0-1.5 yr)}
+\enrole{SOC Analyst L1, Junior AppSec/Security Analyst}
+\begin{tasklist}
+    \opentask{CompTIA Security+ certification}
+    \opentask{eJPTv2 certification (introductory pentesting)}
+    \opentask{Practice SIEM alert triage}
+    \opentask{Learn incident-response fundamentals}
+    \opentask{Use Burp Suite (Community) in hands-on labs}
+    \opentask{Solve easy HackTheBox/TryHackMe boxes weekly}
+    \opentask{Publish first CTF write-ups on GitHub}
+    \opentask{Land my first paid role in AppSec/SOC/DevSecOps}
+\end{tasklist}
+
+\subsection{Stage 2 --- Mid-level (\textasciitilde{}1.5-3 yr)}
+\enrole{AppSec Engineer, DevSecOps Engineer}
+\begin{tasklist}
+    \opentask{AWS Cloud Practitioner certification}
+    \opentask{AWS Certified Security - Specialty certification}
+    \opentask{HashiCorp Certified: Terraform Associate certification}
+    \opentask{CKA (Certified Kubernetes Administrator) certification}
+    \opentask{Practice threat modeling}
+    \opentask{Integrate SAST/DAST/SCA into CI/CD pipelines}
+    \opentask{Learn Infrastructure-as-Code security and secrets management}
+    \opentask{Contribute to an open-source security project}
+    \opentask{Start bug-bounty submissions}
+\end{tasklist}
+
+\subsection{Stage 3 --- Senior (\textasciitilde{}3-5+ yr)}
+\enrole{Senior AppSec Engineer, Security Architect}
+\begin{tasklist}
+    \opentask{OSCP/OSCP+ certification}
+    \opentask{CKS (Certified Kubernetes Security Specialist) certification}
+    \opentask{GIAC certification (GWEB or GCLD)}
+    \opentask{Lead secure SDLC architecture}
+    \opentask{Implement security tooling at scale}
+    \opentask{Mentor other professionals}
+    \opentask{Publish a technical talk or blog post}
+\end{tasklist}
+
+\subsection{Daily habit}
+\begin{tasklist}
+    \opentask{30-60 min of focused study per day}
+    \opentask{Log one thing learned in the repo}
+    \opentask{At least 1 TryHackMe room, home-lab change, or CTF flag per week}
+\end{tasklist}
+
+\section{Experience \& Education}
+\textbf{QA Test Analyst} $\cdot$ Red Cerberus (renamed TestFly in 2023) $\cdot$ Jul 2022 - Jun 2023\\
+Executed regression, smoke, and soak testing on an AAA game title; documented and tracked \textasciitilde{}20 bugs/month via Jira; standardized the team's test cycles in TestRail, with a focus on spotting technical and security risks alongside functional bugs.
+
+\textbf{Education:} Information Security Tecnólogo (in progress, Fatec São Caetano do Sul) $\cdot$ Digital Games Tecnólogo (completed) $\cdot$ Electronics Technician
+
+\vfill
+\begin{center}
+    \small\color{darkgray!70} Generated with Claude Code $\cdot$ \href{https://github.com/Felpomano/felipealexandre-career-path}{github.com/Felpomano/felipealexandre-career-path}
+\end{center}
+
+\end{document}
