@@ -32,7 +32,7 @@ Linguagens : Python · Java · Lua · C#
 - [ ] Construir um home-lab de SOC/SIEM (Wazuh, ELK) documentado publicamente
 - [ ] Obter uma certificação de segurança reconhecida (ex: CompTIA Security+, eJPT)
 
-📍 Roadmap completo, de iniciante a sênior: [ROADMAP.md](ROADMAP.md) · versão em PDF: [guide/career-guide.pdf](guide/career-guide.pdf)
+📍 Roadmap completo, de iniciante a sênior: [ROADMAP.md](ROADMAP.md) · versão em PDF: [guide/career-guide.pdf](guide/career-guide.pdf) · 📓 [Notas de estudo](notes/)
 
 ## 💼 Experiência atual
 
@@ -84,7 +84,7 @@ Languages   : Python · Java · Lua · C#
 - [ ] Build a publicly documented SOC/SIEM home-lab (Wazuh, ELK)
 - [ ] Earn a recognized security certification (e.g. CompTIA Security+, eJPT)
 
-📍 Full beginner-to-senior roadmap: [ROADMAP.md](ROADMAP.md) · PDF version: [guide/career-guide.pdf](guide/career-guide.pdf)
+📍 Full beginner-to-senior roadmap: [ROADMAP.md](ROADMAP.md) · PDF version: [guide/career-guide.pdf](guide/career-guide.pdf) · 📓 [Study notes](notes/)
 
 ## 💼 Current experience
 
