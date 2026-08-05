@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou o Felipe Silva Alexandre
+#  Olá! Eu sou o Felipe Silva Alexandre
 
 **[🇧🇷 Português](#-olá-eu-sou-o-felipe-silva-alexandre) | [🇬🇧 English](#-hi-im-felipe-silva-alexandre)**
 
